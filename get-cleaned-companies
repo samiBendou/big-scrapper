@@ -1,0 +1,1 @@
+select *, sum(company.total) as sum from company where company.total > 1 and length(company.shortened) - length(replace(company.shortened, ' ', '')) < 3 and length(company.shortened ) > 3 group by shortened order by sum desc;

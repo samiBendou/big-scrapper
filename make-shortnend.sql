@@ -1,0 +1,1 @@
+update company set shortened = 'capgemini' where company.company like '%cap gemini%';

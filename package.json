@@ -1,0 +1,26 @@
+{
+  "type": "module",
+  "name": "big-scrap",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "csv": "^6.3.11",
+    "delay": "^6.0.0",
+    "playwright": "^1.52.0",
+    "tldts": "^7.0.4"
+  },
+  "scripts": {
+    "google-linkedin": "node google-linkedin.js",
+    "linkedin": "node linkedin.js",
+    "merge-contacts": "awk 'FNR==1 && NR!=1{next;}{print}'",
+    "extract-companies": "cut -d ',' -f7 | (sed -u 1q; sort) | uniq",
+    "sort-by-hostname": "(sed -u 1q; sort -r -k2 -t , )"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
